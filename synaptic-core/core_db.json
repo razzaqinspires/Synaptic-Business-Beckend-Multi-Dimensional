@@ -1,0 +1,346 @@
+{
+  "contacts": {
+    "3fe3a227-ab41-4e14-a77a-1393ac25b370": {
+      "pushName": "Arifi Razzaq",
+      "level": "new",
+      "status": "awaiting_reply",
+      "lastSeen": "2025-11-02T23:40:26.374Z",
+      "createdAt": "2025-11-02T16:02:53.497Z"
+    },
+    "6ca7a63b-73ad-416d-9053-6f7f46a752ea": {
+      "pushName": "Arifi Razzaq",
+      "level": "new",
+      "status": "awaiting_reply",
+      "lastSeen": "2025-11-03T22:56:54.471Z",
+      "createdAt": "2025-11-03T10:09:03.099Z"
+    },
+    "46f3d863-484a-4845-ab68-1989231743b9": {
+      "pushName": "aaiky亗",
+      "level": "new",
+      "status": "awaiting_reply",
+      "lastSeen": "2025-11-04T07:20:47.475Z",
+      "createdAt": "2025-11-04T05:33:29.583Z"
+    }
+  },
+  "jid_map": {
+    "6283193905842@s.whatsapp.net": "3fe3a227-ab41-4e14-a77a-1393ac25b370",
+    "59206778490968@lid": "6ca7a63b-73ad-416d-9053-6f7f46a752ea",
+    "status@broadcast": "46f3d863-484a-4845-ab68-1989231743b9"
+  },
+  "products": {},
+  "conversations": {
+    "3fe3a227-ab41-4e14-a77a-1393ac25b370": [
+      {
+        "role": "user",
+        "content": "menu",
+        "timestamp": "2025-11-02T16:02:53.498Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ada yang bisa dibantu? (Ketik \"katalog\" untuk lihat produk)",
+        "timestamp": "2025-11-02T16:02:53.498Z"
+      },
+      {
+        "role": "user",
+        "content": "katalog",
+        "timestamp": "2025-11-02T16:02:59.260Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ini daftar produk kami:\n\n\nKetik \"beli [nama produk]\" untuk memesan.",
+        "timestamp": "2025-11-02T16:02:59.260Z"
+      },
+      {
+        "role": "user",
+        "content": "beli",
+        "timestamp": "2025-11-02T16:03:04.225Z"
+      },
+      {
+        "role": "agent",
+        "content": "Maaf Arifi Razzaq, Anda ingin membeli apa? Produk tidak ditemukan. Coba ketik \"katalog\".",
+        "timestamp": "2025-11-02T16:03:04.225Z"
+      },
+      {
+        "role": "user",
+        "content": "list",
+        "timestamp": "2025-11-02T16:03:06.282Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ada yang bisa dibantu? (Ketik \"katalog\" untuk lihat produk)",
+        "timestamp": "2025-11-02T16:03:06.282Z"
+      },
+      {
+        "role": "user",
+        "content": "menu",
+        "timestamp": "2025-11-02T16:03:07.528Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ada yang bisa dibantu? (Ketik \"katalog\" untuk lihat produk)",
+        "timestamp": "2025-11-02T16:03:07.528Z"
+      },
+      {
+        "role": "user",
+        "content": "halip",
+        "timestamp": "2025-11-02T23:04:05.401Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ada yang bisa dibantu? (Ketik \"katalog\" untuk lihat produk)",
+        "timestamp": "2025-11-02T23:04:05.402Z"
+      },
+      {
+        "role": "user",
+        "content": "katalog",
+        "timestamp": "2025-11-02T23:04:10.645Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ini daftar produk kami:\n\n\nKetik \"beli [nama produk]\" untuk memesan.",
+        "timestamp": "2025-11-02T23:04:10.645Z"
+      },
+      {
+        "role": "user",
+        "content": "list",
+        "timestamp": "2025-11-02T23:04:20.356Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ini daftar produk kami:\n\n\nKetik \"beli [nama produk]\" untuk memesan.",
+        "timestamp": "2025-11-02T23:04:20.356Z"
+      },
+      {
+        "role": "user",
+        "content": "menu",
+        "timestamp": "2025-11-02T23:04:23.403Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ini daftar produk kami:\n\n\nKetik \"beli [nama produk]\" untuk memesan.",
+        "timestamp": "2025-11-02T23:04:23.403Z"
+      },
+      {
+        "role": "user",
+        "content": "list",
+        "timestamp": "2025-11-02T23:04:58.753Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ini daftar produk kami:\n\n\nKetik \"beli [nama produk]\" untuk memesan.",
+        "timestamp": "2025-11-02T23:04:58.753Z"
+      },
+      {
+        "role": "user",
+        "content": "ka",
+        "timestamp": "2025-11-02T23:05:04.190Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ada yang bisa dibantu? (Ketik \"katalog\" untuk lihat produk)",
+        "timestamp": "2025-11-02T23:05:04.191Z"
+      },
+      {
+        "role": "user",
+        "content": "menu",
+        "timestamp": "2025-11-02T23:05:12.837Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo Arifi Razzaq, ini daftar produk kami:\n\n\nKetik \"beli [nama produk]\" untuk memesan.",
+        "timestamp": "2025-11-02T23:05:12.837Z"
+      }
+    ],
+    "6ca7a63b-73ad-416d-9053-6f7f46a752ea": [
+      {
+        "role": "user",
+        "content": "halo",
+        "timestamp": "2025-11-03T11:27:21.861Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo! Selamat datang di toko kopi kami. Ada yang bisa saya bantu hari ini?",
+        "timestamp": "2025-11-03T11:27:21.861Z"
+      },
+      {
+        "role": "user",
+        "content": ".menu",
+        "timestamp": "2025-11-03T15:12:19.676Z"
+      },
+      {
+        "role": "agent",
+        "content": "Mohon maaf, saat ini saya belum memiliki daftar menu yang tersedia. Sepertinya katalog produk kami sedang dalam proses pembaruan. Apakah ada hal lain yang bisa saya bantu?",
+        "timestamp": "2025-11-03T15:12:19.677Z"
+      },
+      {
+        "role": "user",
+        "content": ".em u",
+        "timestamp": "2025-11-03T15:12:36.813Z"
+      },
+      {
+        "role": "agent",
+        "content": "Mohon maaf, saat ini saya belum memiliki daftar menu yang tersedia. Katalog produk kami sedang dalam proses pembaruan dan saat ini kosong. Apakah ada hal lain yang bisa saya bantu?",
+        "timestamp": "2025-11-03T15:12:36.813Z"
+      },
+      {
+        "role": "user",
+        "content": "📜 *DAFTAR PERINTAH ARCONES*\n\nPrefix yang tersedia: *[ ., !, #, $ ]*\n\n– *CORE (2)*\n  [»] .menu\n  [»] .ping\n\n– *TESTING (1)*\n  [»] .test\n\n_Dibuat oleh Arcones AI_",
+        "timestamp": "2025-11-03T15:13:16.700Z"
+      },
+      {
+        "role": "agent",
+        "content": "Terima kasih atas informasinya mengenai daftar perintah tersebut. Sebagai agen SYNAPTIC untuk toko kopi, saat ini katalog produk kami sedang dalam proses pembaruan dan belum tersedia. Apakah ada hal lain yang bisa saya bantu terkait kopi atau pesanan Anda?",
+        "timestamp": "2025-11-03T15:13:16.700Z"
+      },
+      {
+        "role": "user",
+        "content": ".menu",
+        "timestamp": "2025-11-03T15:33:04.888Z"
+      },
+      {
+        "role": "agent",
+        "content": "Mohon maaf, saat ini saya belum memiliki daftar menu yang tersedia. Katalog produk kami sedang dalam proses pembaruan dan saat ini kosong. Apakah ada hal lain yang bisa saya bantu?",
+        "timestamp": "2025-11-03T15:33:04.888Z"
+      },
+      {
+        "role": "user",
+        "content": ".setmenu",
+        "timestamp": "2025-11-03T15:33:13.245Z"
+      },
+      {
+        "role": "agent",
+        "content": "Mohon maaf, sepertinya Anda mencoba mencari menu atau daftar produk kami. Saat ini, katalog produk kami masih dalam proses pembaruan dan belum tersedia. Apakah ada hal lain yang bisa saya bantu terkait kopi atau pesanan Anda?",
+        "timestamp": "2025-11-03T15:33:13.245Z"
+      },
+      {
+        "role": "user",
+        "content": ".setmode",
+        "timestamp": "2025-11-03T15:33:17.982Z"
+      },
+      {
+        "role": "agent",
+        "content": "Mohon maaf, saat ini katalog produk kami sedang dalam proses pembaruan dan belum tersedia. Saya tidak bisa memproses perintah '.setmode' ini. Apakah ada hal lain yang bisa saya bantu terkait kopi atau pesanan Anda?",
+        "timestamp": "2025-11-03T15:33:17.982Z"
+      },
+      {
+        "role": "user",
+        "content": "Test berhasil, Arsitektur Builder aktif!",
+        "timestamp": "2025-11-03T15:33:37.324Z"
+      },
+      {
+        "role": "agent",
+        "content": "Baik, terima kasih atas informasinya. Sebagai agen SYNAPTIC untuk toko kopi, saya siap membantu Anda dengan pertanyaan seputar kopi atau pesanan. Namun, perlu diingat bahwa katalog produk kami saat ini masih dalam proses pembaruan dan belum tersedia. Apakah ada hal lain yang bisa saya bantu?",
+        "timestamp": "2025-11-03T15:33:37.325Z"
+      },
+      {
+        "role": "user",
+        "content": ".case:command",
+        "timestamp": "2025-11-03T15:33:47.100Z"
+      },
+      {
+        "role": "agent",
+        "content": "Mohon maaf, sebagai agen SYNAPTIC untuk toko kopi, saya tidak bisa memproses perintah '.case:command' ini. Katalog produk kami saat ini masih dalam proses pembaruan dan belum tersedia. Apakah ada hal lain yang bisa saya bantu terkait kopi atau pesanan Anda?",
+        "timestamp": "2025-11-03T15:33:47.100Z"
+      },
+      {
+        "role": "user",
+        "content": "ping",
+        "timestamp": "2025-11-03T15:34:00.050Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo! Ada yang bisa saya bantu hari ini? Mohon maaf, katalog produk kami saat ini masih dalam proses pembaruan dan belum tersedia.",
+        "timestamp": "2025-11-03T15:34:00.050Z"
+      },
+      {
+        "role": "user",
+        "content": "Menghitung latensi...",
+        "timestamp": "2025-11-03T15:34:13.457Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo! Ada yang bisa saya bantu hari ini? Mohon maaf, katalog produk kami saat ini masih dalam proses pembaruan dan belum tersedia.",
+        "timestamp": "2025-11-03T15:34:13.457Z"
+      },
+      {
+        "role": "user",
+        "content": ".ping",
+        "timestamp": "2025-11-03T15:35:38.481Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo! Ada yang bisa saya bantu hari ini? Mohon maaf, katalog produk kami saat ini masih dalam proses pembaruan dan belum tersedia.",
+        "timestamp": "2025-11-03T15:35:38.481Z"
+      },
+      {
+        "role": "user",
+        "content": "Menghitung latensi...",
+        "timestamp": "2025-11-03T15:35:43.067Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo! Ada yang bisa saya bantu hari ini? Mohon maaf, katalog produk kami saat ini masih dalam proses pembaruan dan belum tersedia.",
+        "timestamp": "2025-11-03T15:35:43.067Z"
+      },
+      {
+        "role": "user",
+        "content": "📜 *DAFTAR PERINTAH ARCONES*\n\nPrefix yang tersedia: *[ ., !, #, $ ]*\n\n– *CORE (2)*\n  [1] .menu\n  [2] .ping\n\n– *OWNER (3)*\n  [3] .setmode\n  [4] .addowner\n  [5] .delowner\n\n_Dibuat oleh Arcones AI_ | Mode: public",
+        "timestamp": "2025-11-03T22:56:50.658Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo! Saya adalah SYNAPTIC Agent untuk toko kopi. Mohon maaf, saya tidak bisa memproses daftar perintah yang Anda berikan karena itu bukan bagian dari layanan toko kopi kami. Katalog produk kami saat ini masih dalam proses pembaruan dan belum tersedia. Apakah ada hal lain yang bisa saya bantu terkait kopi atau pesanan Anda?",
+        "timestamp": "2025-11-03T22:56:50.658Z"
+      },
+      {
+        "role": "user",
+        "content": "Anda tidak memiliki izin untuk menggunakan perintah ini.",
+        "timestamp": "2025-11-03T22:56:59.397Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo! Saya adalah SYNAPTIC Agent untuk toko kopi. Mohon maaf, saya tidak mengerti pesan 'Anda tidak memiliki izin untuk menggunakan perintah ini' dalam konteks toko kopi kami. Katalog produk kami saat ini masih dalam proses pembaruan dan belum tersedia. Apakah ada hal lain yang bisa saya bantu terkait kopi atau pesanan Anda?",
+        "timestamp": "2025-11-03T22:56:59.397Z"
+      }
+    ],
+    "46f3d863-484a-4845-ab68-1989231743b9": [
+      {
+        "role": "user",
+        "content": "*Barangsiapa yg bergantung pada manusia, maka ia akan jenuh dan bosan,barangsiapa yg bergantung pada hartanya,maka ia akan kekurangan, barangsiapa yang bergantung pada akalnya, maka ia akan tersesat.namun barangsiapa yg bergantung pada Allah, maka ia tidak akan jenuh dan bosan, maka ia tidak akan kekurangan,dan ia tidak akan tersesat da goyah*",
+        "timestamp": "2025-11-04T05:33:39.078Z"
+      },
+      {
+        "role": "agent",
+        "content": "Halo! Selamat datang di toko kopi kami. Ada yang bisa saya bantu hari ini?",
+        "timestamp": "2025-11-04T05:33:39.078Z"
+      },
+      {
+        "role": "user",
+        "content": "Alhamdulillah berat badan naik tiga kilo🗿😁",
+        "timestamp": "2025-11-04T07:20:52.276Z"
+      },
+      {
+        "role": "agent",
+        "content": "Wah, selamat ya! Ada yang bisa saya bantu terkait kopi atau pesanan hari ini?",
+        "timestamp": "2025-11-04T07:20:52.276Z"
+      }
+    ]
+  },
+  "carts": {
+    "3fe3a227-ab41-4e14-a77a-1393ac25b370": {
+      "items": {},
+      "totalAmount": 0,
+      "updatedAt": "2025-11-02T16:02:53.498Z"
+    },
+    "6ca7a63b-73ad-416d-9053-6f7f46a752ea": {
+      "items": {},
+      "totalAmount": 0,
+      "updatedAt": "2025-11-03T10:09:03.103Z"
+    },
+    "46f3d863-484a-4845-ab68-1989231743b9": {
+      "items": {},
+      "totalAmount": 0,
+      "updatedAt": "2025-11-04T05:33:29.592Z"
+    }
+  }
+}

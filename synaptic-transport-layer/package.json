@@ -1,0 +1,18 @@
+{
+  "name": "synaptic-transport-layer",
+  "version": "1.0.0",
+  "description": "Layer 1 (Transport) - Hanya menangani koneksi Baileys.",
+  "main": "connection.js",
+  "type": "module",
+  "scripts": {
+    "start": "node connection.js",
+    "dev": "node connection.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.6",
+    "ioredis": "^5.4.1",
+    "pino": "^9.2.0",
+    "pino-pretty": "^11.2.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "synaptic-agent-controller",
+  "version": "1.0.0",
+  "description": "Master Control Program (PM2) untuk SYNAPTIC Agent",
+  "scripts": {
+    "prestart": "npm run kill-all",
+    "start": "pm2 start ecosystem.config.js && pm2 logs",
+    "stop": "pm2 delete all",
+    "kill-all": "pm2 delete all || true && kill-port 6379 || true"
+  },
+  "dependencies": {
+    "kill-port": "^2.0.1",
+    "pm2": "^5.4.2"
+  }
+}

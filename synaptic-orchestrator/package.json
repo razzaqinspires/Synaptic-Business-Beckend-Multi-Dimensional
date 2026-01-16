@@ -1,0 +1,15 @@
+{
+  "name": "synaptic-orchestrator",
+  "version": "1.0.0",
+  "description": "Layer 2 (Orchestrator) - Menerjemahkan data L1 <-> L3.",
+  "main": "orchestrator.js",
+  "type": "module",
+  "scripts": {
+    "start": "node orchestrator.js"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1",
+    "pino": "^9.2.0",
+    "pino-pretty": "^11.2.1"
+  }
+}

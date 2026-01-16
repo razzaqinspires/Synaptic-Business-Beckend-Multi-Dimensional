@@ -1,0 +1,17 @@
+{
+  "name": "synaptic-core",
+  "version": "1.0.0",
+  "description": "Layer 3 (Cognitive Core) - Otak SYNAPTIC Agent.",
+  "main": "core.js",
+  "type": "module",
+  "scripts": {
+    "start": "node core.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.2.3",
+    "ioredis": "^5.4.1",
+    "pino": "^9.2.0",
+    "pino-pretty": "^11.2.1"
+  }
+}
